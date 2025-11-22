@@ -1,0 +1,53 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio cache
+.vs/
+*.user
+*.suo
+
+# Rider / JetBrains
+.idea/
+
+# Logs
+*.log
+
+# Configs geradas em runtime
+launchSettings.json
+
+# Backup files
+*.bak
+
+# ASP.NET hosting
+*.db
+*.sqlite
+*.sqlite3
+
+# NuGet packages (restauráveis)
+*.nupkg
+packages/
+
+# Azure & IIS
+*.pubxml
+*.pubxml.user
+.vscode/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Artifacts
+*.dll
+*.exe
+*.pdb
+
+# Environment/Secrets
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# Docker
+*.env
+docker-data/
